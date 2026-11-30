@@ -11,7 +11,7 @@ SRC_URI = "git://${GO_IMPORT};protocol=${GO_IMPORT_PROTO};branch=main \
 	file://fioconfig.path \
 	file://fioconfig-extract.service \
 "
-SRCREV = "af05a010e63a404e6f5b81d1371d0a94ed6da87a"
+SRCREV = "b1e31a7475f526bf0f7fa68f0b935e880906250c"
 
 UPSTREAM_CHECK_COMMITS = "1"
 

@@ -5,6 +5,8 @@ SRC_URI += " \
 	file://0001-backend-do-not-initialize-fapi-when-not-enabled.patch \
 	file://0002-db-don-t-warn-the-user-when-db-is-not-found.patch \
 	file://0001-sign-skip-pkey-when-signing-during-sign_init.patch \
+	file://0001-fix-assign-non-colliding-tobject-handle-after-deleti.patch \
+	file://0002-fix-return-error-from-token_add_tobject_last-on-hand.patch \
 	file://tmpfiles.conf \
 "
 

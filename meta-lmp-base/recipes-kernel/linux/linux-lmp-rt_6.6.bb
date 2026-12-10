@@ -1,8 +1,8 @@
 include kmeta-linux-lmp-6.6.y.inc
 
-LINUX_VERSION ?= "6.6.87"
+LINUX_VERSION ?= "6.6.164"
 KBRANCH = "linux-v6.6.y-rt"
-SRCREV_machine = "a4080334e237c0ecb0ac4b3ecdc5ec2d8d6dbe31"
+SRCREV_machine = "a98fdbdd56b13bc0e9cd4eda95478f6df15317fb"
 SRCREV_meta = "${KERNEL_META_COMMIT}"
 LINUX_KERNEL_TYPE = "preempt-rt"
 

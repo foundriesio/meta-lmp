@@ -24,7 +24,7 @@ index invariant relied on.
 
 Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
 Signed-off-by: Markus Härer <markus.haerer@gmx.net>
-Upstream-Status: Submitted [https://github.com/tpm2-software/tpm2-pkcs11/pull/937]
+Upstream-Status: Backport [https://github.com/tpm2-software/tpm2-pkcs11/commit/088f3065e815f24a078d4c95c5a369def4696cd0]
 Signed-off-by: Daiane Angolini <daiane.angolini@oss.qualcomm.com>
 ---
  src/lib/token.c | 36 +++++++++++++++++++++++-------------

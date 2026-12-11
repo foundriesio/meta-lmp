@@ -17,7 +17,7 @@ callers already free the tobject and abort on a non-OK return.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Signed-off-by: Markus Härer <markus.haerer@gmx.net>
-Upstream-Status: Submitted [https://github.com/tpm2-software/tpm2-pkcs11/pull/937]
+Upstream-Status: Backport [https://github.com/tpm2-software/tpm2-pkcs11/commit/0207c3487246e99b14ff0813115919f505f2519d]
 Signed-off-by: Daiane Angolini <daiane.angolini@oss.qualcomm.com>
 ---
  src/lib/token.c | 2 +-

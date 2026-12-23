@@ -1,4 +1,4 @@
-DISTRO_VERSION = "5.0.17"
+DISTRO_VERSION = "5.0.22"
 
 # These default to 'oecore' and 'nodistro'
 SDK_NAME_PREFIX = "${DISTRO}"
